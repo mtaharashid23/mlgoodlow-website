@@ -1183,6 +1183,11 @@ body.cursor-ready .cursor-outline {
   max-width: 520px;
 }
 
+/* A multi-paragraph blurb keeps paragraphs close; the last one keeps the full gap before the meta row */
+.featured-book-info .blurb.blurb-para {
+  margin-bottom: 1.1rem;
+}
+
 .featured-book-info .meta {
   display: flex;
   gap: 2rem;
